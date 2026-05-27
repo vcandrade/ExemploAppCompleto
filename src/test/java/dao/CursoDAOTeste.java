@@ -12,9 +12,9 @@ public class CursoDAOTeste {
 	public static void cadastrarCursoTeste() throws SQLException, IOException {
 
 		CursoDTO curso = new CursoDTO();
-		curso.setNome("Engenharia Mecânica");
+		curso.setNome("Bacharelado em Ciências Biológicas");
 		curso.setPeriodo("Integral");
-		curso.setDuracao(10);
+		curso.setDuracao(8);
 
 		Connection conn = BancoDados.conectar();
 		int resultado = new CursoDAO(conn).cadastrar(curso);
