@@ -153,5 +153,4 @@ public class CursoDAO implements DAO<CursoDTO, Integer> {
 			BancoDados.desconectar();
 		}
 	}
-
 }
